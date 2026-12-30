@@ -1,0 +1,4 @@
+Hello, World!
+I am learing file system in Rust.
+I just created this file.
+Now I am reading this file.
